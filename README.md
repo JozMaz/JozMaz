@@ -15,14 +15,14 @@
 - 🧑‍💻 I've been building software for 5+ years, since I started at the iDevBand studio at 15
 - 📱 Mobile apps (React Native, Expo, SwiftUI) and web apps (React, Next.js), backends included
 - 🚀 I like taking an app all the way from the first idea to the App Store
-- 🤖 I use Claude Code every day, and I still read every line before it ships
+- 🤖 AI makes me faster, but the decisions and the quality stay mine
 
 ### ⭐ My projects
 
 | | Project | What it is | Stack |
 |:-:|---|---|---|
 | 📅 | **[Syncday](https://github.com/JozMaz/syncday)**<br><sub>[App Store](https://apps.apple.com/app/syncday/id6819170599) · [getsyncday.com](https://getsyncday.com)</sub> | Day planner for iPhone with shared groups, habits, a focus timer and widgets | SwiftUI · Hono · Cloudflare Workers · Postgres · RevenueCat |
-| ⛪ | **[Assembly Presenter](https://github.com/JozMaz/choirpresenter)**<br><sub>[Download](https://github.com/JozMaz/AssemblyPresenter/releases) for Windows & macOS</sub> | Presentation app for churches: songs, Bible and sermons on screen, live transcript, controlled from a laptop at the front | Electron · Next.js · TypeScript · Cloudflare R2 |
+| ⛪ | **[Assembly Presenter](https://github.com/JozMaz/AssemblyPresenter)**<br><sub>[Download](https://github.com/JozMaz/AssemblyPresenter/releases/latest) for Windows & macOS</sub> | Presentation app for churches: songs, Bible and sermons on screen, live transcript, controlled from a laptop at the front | Electron · Next.js · TypeScript · Cloudflare R2 |
 | 🏔️ | **[Taternik](https://github.com/JozMaz/tatry)**<br><sub>[taternik.app](https://taternik.app) · in development</sub> | iOS map app for the Tatras: every path and peak, closures, LIDAR terrain and a trip journal | SwiftUI · MapLibre · Python · Cloudflare Workers |
 | 💐 | **Kytka**<br><sub>in development</sub> | Marketplace for ordering bouquets from nearby flower shops for pickup | Expo · Next.js · Hono · Drizzle |
 
