@@ -14,7 +14,7 @@
 
 - 🧑‍💻 I've been building software for 5+ years, since I started at the iDevBand studio at 15
 - 📱 Mobile apps (React Native, Expo, SwiftUI) and web apps (React, Next.js), backends included
-- 🚀 My own iPhone app, Syncday, is out on the App Store
+- 🚀 Happiest when an idea turns into something people actually use
 - 🤖 AI makes me faster, but the decisions and the quality stay mine
 
 ### ⭐ My projects
